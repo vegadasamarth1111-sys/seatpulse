@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100" role="img" aria-label="Echoes Unplugged poster">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#241208"/>
+      <stop offset="0.55" stop-color="#170d0a"/>
+      <stop offset="1" stop-color="#090605"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.5" cy="0.4" r="0.55">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="string" x1="0" y1="0" x2="800" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1100" fill="url(#bg)"/>
+  <ellipse cx="400" cy="380" rx="400" ry="330" fill="url(#warm)"/>
+  <g fill="none" stroke="#f59e0b" opacity="0.55">
+    <circle cx="400" cy="370" r="90" stroke-width="2"/>
+    <circle cx="400" cy="370" r="150" stroke-width="1.6" opacity="0.8"/>
+    <circle cx="400" cy="370" r="215" stroke-width="1.2" opacity="0.6"/>
+    <circle cx="400" cy="370" r="285" stroke-width="1" opacity="0.4"/>
+    <circle cx="400" cy="370" r="360" stroke-width="1" opacity="0.25"/>
+  </g>
+  <g opacity="0.85">
+    <ellipse cx="400" cy="372" rx="52" ry="62" fill="#120b08" stroke="#fbbf24" stroke-width="3"/>
+    <circle cx="400" cy="372" r="18" fill="#fbbf24" opacity="0.85"/>
+    <path d="M400 310V150M400 434v92" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+    <path d="M400 150h34M400 168h26M400 186h18" stroke="#a16207" stroke-width="4" stroke-linecap="round"/>
+    <path d="M356 470c0 30 20 52 44 52s44-22 44-52" fill="none" stroke="#fbbf24" stroke-width="3" opacity="0.6"/>
+  </g>
+  <g stroke="url(#string)" stroke-width="1.2" opacity="0.5">
+    <path d="M80 130 L260 330 L400 240 L560 350 L740 160"/>
+    <path d="M80 200 L250 380 L410 300 L570 400 L740 230"/>
+  </g>
+  <g fill="#fde68a">
+    <circle cx="260" cy="330" r="4"/><circle cx="560" cy="350" r="4"/><circle cx="400" cy="240" r="3"/>
+  </g>
+  <text x="70" y="110" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="10" font-weight="600">SEATPULSE · LIVE</text>
+  <text x="70" y="720" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="24" letter-spacing="8" font-weight="600">ARIA SEN</text>
+  <text x="64" y="822" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-2">ECHOES</text>
+  <text x="64" y="912" fill="#f59e0b" font-family="Segoe UI, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-2">UNPLUGGED</text>
+  <rect x="70" y="950" width="120" height="4" rx="2" fill="#fbbf24"/>
+  <text x="70" y="1002" fill="#b8a38d" font-family="Segoe UI, Arial, sans-serif" font-size="22" letter-spacing="3">AN INTIMATE ACOUSTIC EVENING</text>
+  <text x="70" y="1044" fill="#7c6a58" font-family="Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="4">LIMITED SEATS · NO SUPPORT ACT</text>
+</svg>

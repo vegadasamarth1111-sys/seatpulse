@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100" role="img" aria-label="Monolith World Tour poster">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#08080b"/>
+      <stop offset="0.55" stop-color="#111013"/>
+      <stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+    <linearGradient id="slab" x1="260" y1="180" x2="560" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2b2a31"/>
+      <stop offset="0.5" stop-color="#101014"/>
+      <stop offset="1" stop-color="#1d1c22"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="260" y1="180" x2="560" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="0.5" stop-color="#f59e0b" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="beam" cx="0.5" cy="0.1" r="0.8">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1100" fill="url(#bg)"/>
+  <rect x="200" y="0" width="400" height="820" fill="url(#beam)"/>
+  <g stroke="#2a292f" stroke-width="1">
+    <path d="M0 190H800M0 280H800M0 370H800M0 460H800M0 550H800M0 640H800M0 730H800"/>
+  </g>
+  <path d="M300 820V250h200v570z" fill="url(#slab)" stroke="#0a0a0c" stroke-width="3"/>
+  <path d="M300 820V250h200v570" fill="none" stroke="url(#edge)" stroke-width="4"/>
+  <path d="M400 250v570" stroke="#fbbf24" stroke-width="1" opacity="0.25"/>
+  <path d="M300 400h200M300 570h200" stroke="#fbbf24" stroke-width="1" opacity="0.15"/>
+  <g fill="#fbbf24">
+    <rect x="380" y="490" width="40" height="4" opacity="0.9"/>
+    <rect x="390" y="470" width="20" height="4" opacity="0.5"/>
+  </g>
+  <g fill="#1c1b20" stroke="#3f3e46" stroke-width="1">
+    <path d="M120 820h560l60 60H60z"/>
+  </g>
+  <g fill="#0a0a0c" opacity="0.85">
+    <path d="M100 880c60-30 120-30 180 0s120 30 180 0 120-30 180 0 100 20 160 0v220H100z"/>
+  </g>
+  <text x="70" y="110" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="10" font-weight="600">SEATPULSE · LIVE</text>
+  <text x="70" y="946" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="24" letter-spacing="8" font-weight="600">KAIJU · WORLD TOUR</text>
+  <text x="60" y="1042" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="118" font-weight="800" letter-spacing="-4">MONOLITH</text>
+  <text x="70" y="1084" fill="#8e8b96" font-family="Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="6">50,000 SEATS · ONE MONUMENTAL NIGHT</text>
+</svg>

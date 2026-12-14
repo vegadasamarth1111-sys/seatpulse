@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100" role="img" aria-label="Neon Harbor Live poster">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#03111c"/>
+      <stop offset="0.5" stop-color="#04202c"/>
+      <stop offset="1" stop-color="#02080d"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="refl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.45">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1100" fill="url(#bg)"/>
+  <ellipse cx="400" cy="420" rx="380" ry="330" fill="url(#glow)"/>
+  <circle cx="400" cy="410" r="150" fill="url(#moon)" opacity="0.95"/>
+  <circle cx="400" cy="410" r="190" fill="none" stroke="#67e8f9" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="400" cy="410" r="250" fill="none" stroke="#67e8f9" stroke-width="1" opacity="0.25"/>
+  <g fill="none" stroke="#164e63" stroke-width="2" opacity="0.9">
+    <path d="M0 620c80-20 120-20 200 0s120 20 200 0 120-20 200 0 120 20 200 0"/>
+    <path d="M0 660c80-20 120-20 200 0s120 20 200 0 120-20 200 0 120 20 200 0"/>
+    <path d="M0 700c80-20 120-20 200 0s120 20 200 0 120-20 200 0 120 20 200 0"/>
+  </g>
+  <g fill="#22d3ee" opacity="0.5">
+    <circle cx="120" cy="640" r="3"/><circle cx="300" cy="675" r="3"/><circle cx="500" cy="645" r="3"/><circle cx="680" cy="690" r="3"/>
+  </g>
+  <g opacity="0.9">
+    <path d="M330 760h140l-20 60h-100z" fill="#0e2a36" stroke="#155e75" stroke-width="2"/>
+    <path d="M400 700v60" stroke="#155e75" stroke-width="3"/>
+    <path d="M400 700l90 40-90 18z" fill="#67e8f9" opacity="0.85"/>
+  </g>
+  <path d="M300 820h200l-40 280h-120z" fill="url(#refl)" opacity="0.7"/>
+  <g stroke="#22d3ee" stroke-width="2" opacity="0.6">
+    <path d="M150 850h60M140 890h80M160 930h40M610 860h40M590 900h70M620 940h30"/>
+  </g>
+  <text x="70" y="110" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="10" font-weight="600">SEATPULSE · LIVE</text>
+  <text x="70" y="720" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="24" letter-spacing="8" font-weight="600">HARBOR LIGHTS</text>
+  <text x="64" y="822" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-3">NEON</text>
+  <text x="64" y="912" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-3">HARBOR</text>
+  <rect x="70" y="950" width="120" height="4" rx="2" fill="#22d3ee"/>
+  <text x="70" y="1002" fill="#93b8c4" font-family="Segoe UI, Arial, sans-serif" font-size="22" letter-spacing="3">LIVE FROM THE WATERFRONT</text>
+  <text x="70" y="1044" fill="#5f8794" font-family="Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="4">GATES 18:30 · SHOW 20:00</text>
+</svg>

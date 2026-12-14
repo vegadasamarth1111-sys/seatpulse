@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# environment secrets
+.env
+server/.env
+!.env.example
+!server/.env.example
+
+# database files
+server/data/
+*.db
+*.db-shm
+*.db-wal
+
+# build output
+client/dist/
+dist/
+
+# logs
+*.log
+npm-debug.log*
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# test artifacts
+coverage/
+test-results/
