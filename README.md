@@ -2,6 +2,8 @@
 
 A production-style, full-stack seat booking platform for live shows. Browse an event, open a live 50,000-seat map, hold seats for five minutes, pay by **card or UPI QR**, and receive a scannable ticket — without a seat ever being sold twice.
 
+> **New here?** Read **[`MASTER_README.md`](./MASTER_README.md)** — a single master guide that explains what the app is, what it is built with, how every piece works, and the core engineering fundamentals behind it.
+
 > **Sandbox project.** No real payment gateway is contacted. Cards are simulated locally and the UPI QR is a demo checkout. See [Payments](#payments) before using a real UPI ID.
 
 ---
